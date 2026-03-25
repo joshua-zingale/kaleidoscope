@@ -381,7 +381,7 @@ static void MainLoop() {
     default:
       auto expr = ParseTopLevelExpr();
       if (expr != nullptr)
-        fprintf(stderr, "Parsed a top-level expression.");
+        fprintf(stderr, "Parsed a top-level expression.\n");
       else
         getNextToken();
       break;
